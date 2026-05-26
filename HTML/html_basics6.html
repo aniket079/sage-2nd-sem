@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<!-- 
+DAY 7 MASTER TEMPLATE
+TOPIC:
+Best Practices & Real-World HTML
+-->
+
+<html lang="en">
+
+<head>
+
+    <!-- CHARACTER ENCODING -->
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE META TAG -->
+    <!-- Makes website mobile-friendly -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- PAGE DESCRIPTION -->
+    <meta 
+        name="description" 
+        content="Professional HTML Structure Example"
+    >
+
+    <!-- PAGE TITLE -->
+    <title>Professional HTML Website</title>
+
+    <!-- 
+    EXTERNAL CSS FILE
+    Best practice for styling
+    -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- 
+    INTERNAL CSS
+    Usually avoided in large projects
+    but useful for quick testing
+    -->
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<!-- ================================= -->
+<!-- HEADER -->
+<!-- ================================= -->
+
+<header>
+
+    <!-- WEBSITE LOGO -->
+
+    <img 
+        src="images/logo.png"
+        alt="Website Logo"
+        width="100"
+    >
+
+    <h1>My Professional Website</h1>
+
+    <p>
+        Learning Real-World HTML Structure
+    </p>
+
+</header>
+
+<hr>
+
+<!-- ================================= -->
+<!-- NAVIGATION -->
+<!-- ================================= -->
+
+<nav>
+
+    <!-- Navigation Menu -->
+
+    <a href="index.html">Home</a> |
+
+    <a href="about.html">About</a> |
+
+    <a href="services.html">Services</a> |
+
+    <a href="contact.html">Contact</a>
+
+</nav>
+
+<hr>
+
+<!-- ================================= -->
+<!-- MAIN CONTENT -->
+<!-- ================================= -->
+
+<main>
+
+<!-- HERO SECTION -->
+
+<section>
+
+    <h2>Welcome Section</h2>
+
+    <p>
+        This webpage demonstrates professional
+        HTML structure and best practices.
+    </p>
+
+</section>
+
+<hr>
+
+<!-- ARTICLE SECTION -->
+
+<section>
+
+    <article>
+
+        <h2>Why Clean HTML Matters</h2>
+
+        <p>
+
+            Clean HTML improves readability,
+            accessibility, maintainability,
+            and SEO performance.
+
+        </p>
+
+    </article>
+
+</section>
+
+<hr>
+
+<!-- IMAGE SECTION -->
+
+<section>
+
+    <h2>Optimized Images</h2>
+
+    <!-- 
+    Best Practice:
+    Always use alt text
+    -->
+
+    <img 
+        src="images/workspace.jpg"
+        alt="Developer Workspace"
+        width="400"
+    >
+
+</section>
+
+<hr>
+
+<!-- FORM SECTION -->
+
+<section>
+
+    <h2>Contact Form</h2>
+
+    <form>
+
+        <label for="name">Name:</label>
+
+        <br>
+
+        <input 
+            type="text"
+            id="name"
+            placeholder="Enter name"
+        >
+
+        <br><br>
+
+        <label for="email">Email:</label>
+
+        <br>
+
+        <input 
+            type="email"
+            id="email"
+            placeholder="Enter email"
+        >
+
+        <br><br>
+
+        <input type="submit">
+
+    </form>
+
+</section>
+
+</main>
+
+<hr>
+
+<!-- ================================= -->
+<!-- FOOTER -->
+<!-- ================================= -->
+
+<footer>
+
+    <p>
+        © 2026 Professional HTML Website
+    </p>
+
+</footer>
+
+<!-- ================================= -->
+<!-- INLINE JAVASCRIPT -->
+<!-- ================================= -->
+
+<script>
+
+/*
+Inline JavaScript
+Usually moved to external JS file
+in real projects.
+*/
+
+console.log("Website Loaded Successfully");
+
+</script>
+
+</body>
+
+</html>
